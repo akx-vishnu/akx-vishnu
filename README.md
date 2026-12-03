@@ -122,11 +122,13 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 ## 📊 &nbsp;GitHub Stats
 
+> Live activity, updated automatically.
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akx-vishnu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="180"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akx-vishnu&theme=tokyonight" height="180"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akx-vishnu&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=akx-vishnu&theme=tokyonight" height="180"/>
 
 <br/><br/>
 
