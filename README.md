@@ -120,6 +120,11 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 <br/>
 
+<!-- START -->
+<!-- END -->
+
+<br/>
+
 ## 📊 &nbsp;GitHub Stats
 
 > Live activity, updated automatically.
