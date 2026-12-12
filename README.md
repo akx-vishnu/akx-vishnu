@@ -123,19 +123,19 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 <!-- START -->
 ## 🆕 Latest projects
 
-- [hinglish-notes](https://github.com/akx-vishnu/hinglish-notes) · [live](https://hinglish-notes-five.vercel.app) Hinglish meeting notes: action items, owners, due dates and decisions from Hinglish calls. Runs in the browser.
-- [pr-risk-radar](https://github.com/akx-vishnu/pr-risk-radar) · [live](https://pr-risk-radar-delta.vercel.app) 
-- [mcp-studio](https://github.com/akx-vishnu/mcp-studio) · [live](https://mcp-studio-akshaj.vercel.app) Design, test and export Model Context Protocol tools in the browser. No sign-up, no API keys.
-- [hirekit](https://github.com/akx-vishnu/hirekit) · [live](https://hirekit-akshaj.vercel.app) Parse your resume, match it to a job post, tailor the bullets and track applications. Runs entirely in your browser.
-- [devwrapped](https://github.com/akx-vishnu/devwrapped) · [live](https://devwrapped-akshaj.vercel.app) Your year on GitHub, wrapped: commits, PRs, open-source work, languages and coding rhythm as shareable cards. React + TypeScript + Vite.
+- [retrystorm](https://github.com/akx-vishnu/retrystorm) · [live](https://retrystorm.vercel.app) Simulate retry storms in your browser: see when a short slowdown becomes an outage that never recovers.
+- [locklens](https://github.com/akx-vishnu/locklens) · [live](https://locklens.vercel.app) See which locks a PostgreSQL migration takes and watch queries queue behind it. Runs in your browser.
+- [hiddenink](https://github.com/akx-vishnu/hiddenink) · [live](https://hiddenink-akshaj.vercel.app) Scan AI agent instruction files for invisible text, prompt injection and risky commands. Runs in your browser.
+- [hinglish-notes](https://github.com/akx-vishnu/hinglish-notes) · [live](https://hinglish-notes-akshaj.vercel.app) Hinglish meeting notes: action items, owners, due dates and decisions from Hinglish calls. Runs in the browser.
+- [pr-risk-radar](https://github.com/akx-vishnu/pr-risk-radar) · [live](https://pr-risk-radar-akshaj.vercel.app) Explainable 0 to 100 risk score for a GitHub pull request, with a reviewer checklist and share link.
 
 ## 🔀 Recent merged pull requests
 
+- [pvollenweider/benevoles#1675](https://github.com/pvollenweider/benevoles/pull/1675) fix(members): answer 409 when a concurrent create takes the email
+- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#388](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/388) Add a speed profile computed from the course's curvature
+- [mosaico-labs/mosaico#1320](https://github.com/mosaico-labs/mosaico/pull/1320) fix(sdk-py): check list elements and scalar types in the unmodeled schema diff
+- [mosaico-labs/mosaico#1308](https://github.com/mosaico-labs/mosaico/pull/1308) feat(sdk-py): add notification ls/purge commands to the CLI
 - [ClickHouse/loom#2092](https://github.com/ClickHouse/loom/pull/2092) fix(plugins): skip the slash-command caveat and echoes when picking the session goal
-- [ueberdosis/hocuspocus#1233](https://github.com/ueberdosis/hocuspocus/pull/1233) feat(extension-redis): add storeDelay to decouple the store wait from disconnectDelay
-- [pvollenweider/benevoles#1632](https://github.com/pvollenweider/benevoles/pull/1632) fix(members): agree the member import result with its numbers
-- [pvollenweider/benevoles#1630](https://github.com/pvollenweider/benevoles/pull/1630) fix(invitations): agree the invitation modal count with its numbers
-- [pvollenweider/benevoles#1629](https://github.com/pvollenweider/benevoles/pull/1629) fix(members): give the members search field an accessible name
 <!-- END -->
 
 <br/>
