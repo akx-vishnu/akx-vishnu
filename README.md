@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-akshajvnair--dev.vercel.app-0ea5e9?style=for-the-badge)](https://akshajvnair-dev.vercel.app)
+[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-akshajvnair.vercel.app-0ea5e9?style=for-the-badge)](https://akshajvnair.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akx-vishnu)
 [![ProtonMail](https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:akshajvnair.dev@gmail.com)
 [![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-Freelance%20%26%20Full--time-22c55e?style=for-the-badge)](mailto:akshajvnair.dev@gmail.com)
@@ -192,7 +192,7 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 [![Email](https://img.shields.io/badge/Email-akshajvnair.dev%40gmail.com-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:akshajvnair.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akx--vishnu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akx-vishnu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-akshajvnair--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://akshajvnair-dev.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-akshajvnair.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://akshajvnair.vercel.app)
 
 <br/>
 
