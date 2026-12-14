@@ -94,27 +94,27 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 <div align="center">
 
-| 🌿 | **[EcoScan AI](https://github.com/akx-vishnu/EcoScan-AI)** |
+| 🌿 | **[EcoScan AI](https://github.com/akx-vishnu/EcoScan-AI)** · [live](https://ecoscanai-app.vercel.app) |
 |:---:|:---|
-| Stack | `React` `Flask` `FastAPI` `PostgreSQL` |
-| About | AI-powered plant disease detection & eco-awareness platform |
+| Stack | `React` `Flask` `PostgreSQL` `Docker` `Groq` `Tesseract OCR` |
+| About | AI food label analyzer: scan a label, get personalised health & eco scores and an AI chatbot |
 | ⭐ | Presented as a research paper at **MESKCON International Conference 2026** |
 
 <br/>
 
-| 🚌 | **[RTS Fleet Manager](https://github.com/akx-vishnu/rts-fleet-manager)** |
+| 🚌 | **[RTS Fleet Manager](https://rts-fleet-manager.vercel.app)** |
 |:----:|:----|
-| Stack | `React` `NestJS` `PostgreSQL` `Docker` |
+| Stack | `Next.js` `NestJS` `PostgreSQL` `Redis` `Socket.IO` |
 | About | Real-time fleet tracking & operations management system |
 | ⭐ | Role-based access · live tracking · Docker-containerised deployment |
 
 <br/>
 
-| 📚 | **[AbsoluteMinds — Library Management System](https://github.com/akx-vishnu/AbsoluteMinds-Library-Management-System)** |
+| 📚 | **[Shelfwise](https://github.com/akx-vishnu/shelfwise)** · [Windows app](https://github.com/akx-vishnu/shelfwise/releases/latest) |
 |:---:|:---|
-| Stack | `Next.js` `PostgreSQL` |
-| About | Full-featured LMS with member management, book catalog & fine tracking |
-| ⭐ | Clean UI with search, issue/return workflows |
+| Stack | `Python` `Tkinter` `MySQL` `GitHub Actions` |
+| About | Library management desktop app with barcode lending, reservations, fines & a member kiosk |
+| ⭐ | Loan rules enforced by MySQL itself · tested against a real database · borrowing insights |
 
 </div>
 
