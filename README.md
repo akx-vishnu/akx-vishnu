@@ -123,19 +123,19 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 <!-- START -->
 ## 🆕 Latest projects
 
+- [evalnoise](https://github.com/akx-vishnu/evalnoise) · [live](https://evalnoise.vercel.app) Is your prompt improvement real or noise? Paired significance tests for LLM eval results, in the browser.
+- [shelfwise](https://github.com/akx-vishnu/shelfwise) · [live](https://github.com/akx-vishnu/shelfwise/releases/latest) Library management desktop app in Python, Tkinter and MySQL: barcode circulation, reservations, member kiosk and insights
+- [trustdiff](https://github.com/akx-vishnu/trustdiff) · [live](https://trustdiff.vercel.app) See what a package-lock change asks you to trust: malware, removed releases, new publishers, lost provenance and install scripts. Runs in your browser.
 - [emotion-lens](https://github.com/akx-vishnu/emotion-lens) · [live](https://emotion-lens-akshaj.vercel.app) Detect emotions in English text, privately in your browser, with Transformers.js. No server, no API key.
 - [retrystorm](https://github.com/akx-vishnu/retrystorm) · [live](https://retrystorm.vercel.app) Simulate retry storms in your browser: see when a short slowdown becomes an outage that never recovers.
-- [locklens](https://github.com/akx-vishnu/locklens) · [live](https://locklens.vercel.app) See which locks a PostgreSQL migration takes and watch queries queue behind it. Runs in your browser.
-- [hiddenink](https://github.com/akx-vishnu/hiddenink) · [live](https://hiddenink-akshaj.vercel.app) Scan AI agent instruction files for invisible text, prompt injection and risky commands. Runs in your browser.
-- [hinglish-notes](https://github.com/akx-vishnu/hinglish-notes) · [live](https://hinglish-notes-akshaj.vercel.app) Hinglish meeting notes: action items, owners, due dates and decisions from Hinglish calls. Runs in the browser.
 
 ## 🔀 Recent merged pull requests
 
+- [shuxiachai/academic-commercialization-agent#1008](https://github.com/shuxiachai/academic-commercialization-agent/pull/1008) fix(web): announce sign-in and access-code errors to screen readers
+- [mxsm/rocketmq-rust#14463](https://github.com/mxsm/rocketmq-rust/pull/14463) ISSUE #14453 📝Explain the accumulator defaults when producer batch settings are omitted
+- [shuxiachai/academic-commercialization-agent#1007](https://github.com/shuxiachai/academic-commercialization-agent/pull/1007) fix(web): join the Chinese scope card's sentences without a space
+- [cassandra/home-information#548](https://github.com/cassandra/home-information/pull/548) Move video data attributes into the DIVID client-server namespace
 - [mosaico-labs/mosaico#1308](https://github.com/mosaico-labs/mosaico/pull/1308) feat(sdk-py): add notification ls/purge commands to the CLI
-- [erkamyaman/rea-games#417](https://github.com/erkamyaman/rea-games/pull/417) fix(bundle): refuse an import of a name the module does not export
-- [pvollenweider/benevoles#1675](https://github.com/pvollenweider/benevoles/pull/1675) fix(members): answer 409 when a concurrent create takes the email
-- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#388](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/388) Add a speed profile computed from the course's curvature
-- [mosaico-labs/mosaico#1320](https://github.com/mosaico-labs/mosaico/pull/1320) fix(sdk-py): check list elements and scalar types in the unmodeled schema diff
 <!-- END -->
 
 <br/>
