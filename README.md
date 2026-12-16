@@ -131,11 +131,11 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 ## 🔀 Recent merged pull requests
 
+- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#394](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/394) Add an occupancy grid map with log-odds updates along LiDAR rays
+- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#393](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/393) Document PsoPathPlanner's constructor arguments with the PSO update
 - [shuxiachai/academic-commercialization-agent#1008](https://github.com/shuxiachai/academic-commercialization-agent/pull/1008) fix(web): announce sign-in and access-code errors to screen readers
 - [mxsm/rocketmq-rust#14463](https://github.com/mxsm/rocketmq-rust/pull/14463) ISSUE #14453 📝Explain the accumulator defaults when producer batch settings are omitted
 - [shuxiachai/academic-commercialization-agent#1007](https://github.com/shuxiachai/academic-commercialization-agent/pull/1007) fix(web): join the Chinese scope card's sentences without a space
-- [cassandra/home-information#548](https://github.com/cassandra/home-information/pull/548) Move video data attributes into the DIVID client-server namespace
-- [mosaico-labs/mosaico#1308](https://github.com/mosaico-labs/mosaico/pull/1308) feat(sdk-py): add notification ls/purge commands to the CLI
 <!-- END -->
 
 <br/>
