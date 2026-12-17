@@ -131,11 +131,11 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 ## 🔀 Recent merged pull requests
 
+- [Aletheore/Aletheore#1898](https://github.com/Aletheore/Aletheore/pull/1898) feat(cli): add --json output to hallbook files
+- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#569](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/569) docs: add ElasticBandsPathPlanner constructor docstring
+- [melgarafael/DeskcommCRM#6472](https://github.com/melgarafael/DeskcommCRM/pull/6472) fix(i18n): painel de vendas em inglês (#6409)
 - [ShisatoYano/AutonomousVehicleControlBeginnersGuide#394](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/394) Add an occupancy grid map with log-odds updates along LiDAR rays
 - [ShisatoYano/AutonomousVehicleControlBeginnersGuide#393](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/393) Document PsoPathPlanner's constructor arguments with the PSO update
-- [shuxiachai/academic-commercialization-agent#1008](https://github.com/shuxiachai/academic-commercialization-agent/pull/1008) fix(web): announce sign-in and access-code errors to screen readers
-- [mxsm/rocketmq-rust#14463](https://github.com/mxsm/rocketmq-rust/pull/14463) ISSUE #14453 📝Explain the accumulator defaults when producer batch settings are omitted
-- [shuxiachai/academic-commercialization-agent#1007](https://github.com/shuxiachai/academic-commercialization-agent/pull/1007) fix(web): join the Chinese scope card's sentences without a space
 <!-- END -->
 
 <br/>
