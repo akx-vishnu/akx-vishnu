@@ -131,11 +131,11 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 ## 🔀 Recent merged pull requests
 
+- [enthought/comtypes#1051](https://github.com/enthought/comtypes/pull/1051) docs: Document `IDispatch` and dispinterfaces in `com_interfaces.rst`
 - [ShisatoYano/AutonomousVehicleControlBeginnersGuide#388](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/388) Add a speed profile computed from the course's curvature
 - [ShisatoYano/AutonomousVehicleControlBeginnersGuide#394](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/394) Add an occupancy grid map with log-odds updates along LiDAR rays
 - [Aletheore/Aletheore#1898](https://github.com/Aletheore/Aletheore/pull/1898) feat(cli): add --json output to hallbook files
 - [melgarafael/DeskcommCRM#6472](https://github.com/melgarafael/DeskcommCRM/pull/6472) fix(i18n): painel de vendas em inglês (#6409)
-- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#569](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/569) docs: add ElasticBandsPathPlanner constructor docstring
 <!-- END -->
 
 <br/>
