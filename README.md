@@ -123,19 +123,19 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 <!-- START -->
 ## 🆕 Latest projects
 
+- [seqscan](https://github.com/akx-vishnu/seqscan) · [live](https://seqscan.vercel.app) Postgres index advisor in your browser: builds each candidate index on PGlite, measures it and keeps only what helps
 - [evalnoise](https://github.com/akx-vishnu/evalnoise) · [live](https://evalnoise.vercel.app) Is your prompt improvement real or noise? Paired significance tests for LLM eval results, in the browser.
 - [shelfwise](https://github.com/akx-vishnu/shelfwise) · [live](https://github.com/akx-vishnu/shelfwise/releases/latest) Library management desktop app in Python, Tkinter and MySQL: barcode circulation, reservations, member kiosk and insights
 - [trustdiff](https://github.com/akx-vishnu/trustdiff) · [live](https://trustdiff.vercel.app) See what a package-lock change asks you to trust: malware, removed releases, new publishers, lost provenance and install scripts. Runs in your browser.
 - [emotion-lens](https://github.com/akx-vishnu/emotion-lens) · [live](https://emotion-lens-akshaj.vercel.app) Detect emotions in English text, privately in your browser, with Transformers.js. No server, no API key.
-- [retrystorm](https://github.com/akx-vishnu/retrystorm) · [live](https://retrystorm.vercel.app) Simulate retry storms in your browser: see when a short slowdown becomes an outage that never recovers.
 
 ## 🔀 Recent merged pull requests
 
+- [Aletheore/Aletheore#1946](https://github.com/Aletheore/Aletheore/pull/1946) feat(semgrep): flag Kotlin ObjectInputStream on request data
+- [shuxiachai/academic-commercialization-agent#1135](https://github.com/shuxiachai/academic-commercialization-agent/pull/1135) fix(grounding): read tesla and peak watts in the citation check
+- [mirabase/mirabase#223](https://github.com/mirabase/mirabase/pull/223) ci: fail env-reference --check on a variable without a description
 - [enthought/comtypes#1051](https://github.com/enthought/comtypes/pull/1051) docs: Document `IDispatch` and dispinterfaces in `com_interfaces.rst`
 - [ShisatoYano/AutonomousVehicleControlBeginnersGuide#388](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/388) Add a speed profile computed from the course's curvature
-- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#394](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/394) Add an occupancy grid map with log-odds updates along LiDAR rays
-- [Aletheore/Aletheore#1898](https://github.com/Aletheore/Aletheore/pull/1898) feat(cli): add --json output to hallbook files
-- [melgarafael/DeskcommCRM#6472](https://github.com/melgarafael/DeskcommCRM/pull/6472) fix(i18n): painel de vendas em inglês (#6409)
 <!-- END -->
 
 <br/>
