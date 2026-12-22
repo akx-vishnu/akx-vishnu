@@ -131,11 +131,11 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 ## 🔀 Recent merged pull requests
 
+- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#394](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/394) Add an occupancy grid map with log-odds updates along LiDAR rays
 - [Aletheore/Aletheore#1946](https://github.com/Aletheore/Aletheore/pull/1946) feat(semgrep): flag Kotlin ObjectInputStream on request data
 - [shuxiachai/academic-commercialization-agent#1135](https://github.com/shuxiachai/academic-commercialization-agent/pull/1135) fix(grounding): read tesla and peak watts in the citation check
 - [mirabase/mirabase#223](https://github.com/mirabase/mirabase/pull/223) ci: fail env-reference --check on a variable without a description
 - [enthought/comtypes#1051](https://github.com/enthought/comtypes/pull/1051) docs: Document `IDispatch` and dispinterfaces in `com_interfaces.rst`
-- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#388](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/388) Add a speed profile computed from the course's curvature
 <!-- END -->
 
 <br/>
