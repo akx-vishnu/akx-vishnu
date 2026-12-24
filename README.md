@@ -102,11 +102,11 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 
 <br/>
 
-| 🚌 | **[RTS Fleet Manager](https://rts-fleet-manager.vercel.app)** |
+| 🚌 | **[RTS NavPro](https://rts-navpro.vercel.app)** |
 |:----:|:----|
-| Stack | `Next.js` `NestJS` `PostgreSQL` `Redis` `Socket.IO` |
-| About | Real-time fleet tracking & operations management system |
-| ⭐ | Role-based access · live tracking · Docker-containerised deployment |
+| Stack | `React` `TypeScript` `Express` `Prisma` `PostgreSQL` `Socket.IO` `Flutter` |
+| About | Employee transport & fleet management platform with live vehicle tracking and an Android driver app |
+| ⭐ | Load-tested with 60 concurrent drivers · offline-ready driver app · role-based access |
 
 <br/>
 
