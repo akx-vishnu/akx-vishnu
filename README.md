@@ -123,11 +123,11 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 <!-- START -->
 ## 🆕 Latest projects
 
+- [slotwise](https://github.com/akx-vishnu/slotwise) · [live](https://slotwise-akshaj.vercel.app) No-show recovery for appointment clinics: risk scoring, reminder plans and ranked waitlist backfill. React, TypeScript, Vercel.
 - [hookdoctor](https://github.com/akx-vishnu/hookdoctor) · [live](https://hookdoctor.vercel.app) Find out why a webhook signature fails: paste a request and a test secret, get the cause for Stripe, GitHub, Slack, Shopify, Standard Webhooks and Linear. Runs in your browser.
 - [phantompkg](https://github.com/akx-vishnu/phantompkg) · [live](https://phantompkg.vercel.app) Paste an AI answer or a dependency file and see which npm and PyPI packages do not exist, are brand new or look like typosquats. Runs in your browser.
 - [seqscan](https://github.com/akx-vishnu/seqscan) · [live](https://seqscan.vercel.app) Postgres index advisor in your browser: builds each candidate index on PGlite, measures it and keeps only what helps
 - [evalnoise](https://github.com/akx-vishnu/evalnoise) · [live](https://evalnoise.vercel.app) Is your prompt improvement real or noise? Paired significance tests for LLM eval results, in the browser.
-- [shelfwise](https://github.com/akx-vishnu/shelfwise) · [live](https://github.com/akx-vishnu/shelfwise/releases/latest) Library management desktop app in Python, Tkinter and MySQL: barcode circulation, reservations, member kiosk and insights
 
 ## 🔀 Recent merged pull requests
 
