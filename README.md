@@ -123,19 +123,19 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 <!-- START -->
 ## 🆕 Latest projects
 
+- [fixdesk](https://github.com/akx-vishnu/fixdesk) · [live](https://fixdesk-akshaj.vercel.app) Maintenance triage and vendor dispatch for small property managers: rank tenant messages by urgency, spot building-wide faults, send the right vendor
 - [quotefox](https://github.com/akx-vishnu/quotefox) · [live](https://quotefox-akshaj.vercel.app) Freight quote copilot for small forwarders: paste a customer email, compare carriers, quote the margin most likely to win.
 - [chasely](https://github.com/akx-vishnu/chasely) · [live](https://chasely-akshaj.vercel.app) Overdue-invoice follow-ups for small agencies: client reliability scores, tone-by-age reminders, promise tracking and an 8-week cash forecast.
 - [slotwise](https://github.com/akx-vishnu/slotwise) · [live](https://slotwise-akshaj.vercel.app) No-show recovery for appointment clinics: risk scoring, reminder plans and ranked waitlist backfill. React, TypeScript, Vercel.
 - [hookdoctor](https://github.com/akx-vishnu/hookdoctor) · [live](https://hookdoctor.vercel.app) Find out why a webhook signature fails: paste a request and a test secret, get the cause for Stripe, GitHub, Slack, Shopify, Standard Webhooks and Linear. Runs in your browser.
-- [phantompkg](https://github.com/akx-vishnu/phantompkg) · [live](https://phantompkg.vercel.app) Paste an AI answer or a dependency file and see which npm and PyPI packages do not exist, are brand new or look like typosquats. Runs in your browser.
 
 ## 🔀 Recent merged pull requests
 
+- [shuxiachai/academic-commercialization-agent#1557](https://github.com/shuxiachai/academic-commercialization-agent/pull/1557) Label the scorecard opportunity as such in the brief
+- [shuxiachai/academic-commercialization-agent#1552](https://github.com/shuxiachai/academic-commercialization-agent/pull/1552) Print a source's address, not the search box
 - [shuxiachai/academic-commercialization-agent#1467](https://github.com/shuxiachai/academic-commercialization-agent/pull/1467) Give the start page and the admin console a main landmark
 - [shuxiachai/academic-commercialization-agent#1468](https://github.com/shuxiachai/academic-commercialization-agent/pull/1468) Underline links in a report's text and under the start page's scorecard
 - [mirabase/mirabase#579](https://github.com/mirabase/mirabase/pull/579) docs: add the Chinese glossary
-- [ShisatoYano/AutonomousVehicleControlBeginnersGuide#388](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/388) Add a speed profile computed from the course's curvature
-- [Aletheore/Aletheore#2088](https://github.com/Aletheore/Aletheore/pull/2088) feat(semgrep): report Go request data converted to template.URL
 <!-- END -->
 
 <br/>
