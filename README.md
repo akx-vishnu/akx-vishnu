@@ -123,19 +123,19 @@ I'm a **freelance full stack developer** available for projects, contracts, and 
 <!-- START -->
 ## 🆕 Latest projects
 
+- [stocknudge](https://github.com/akx-vishnu/stocknudge) · [live](https://stocknudge.vercel.app) Reorder planner for small shops: forecasts demand, flags stockouts and dead stock, drafts purchase orders per supplier.
 - [fixdesk](https://github.com/akx-vishnu/fixdesk) · [live](https://fixdesk-akshaj.vercel.app) Maintenance triage and vendor dispatch for small property managers: rank tenant messages by urgency, spot building-wide faults, send the right vendor
 - [quotefox](https://github.com/akx-vishnu/quotefox) · [live](https://quotefox-akshaj.vercel.app) Freight quote copilot for small forwarders: paste a customer email, compare carriers, quote the margin most likely to win.
 - [chasely](https://github.com/akx-vishnu/chasely) · [live](https://chasely-akshaj.vercel.app) Overdue-invoice follow-ups for small agencies: client reliability scores, tone-by-age reminders, promise tracking and an 8-week cash forecast.
 - [slotwise](https://github.com/akx-vishnu/slotwise) · [live](https://slotwise-akshaj.vercel.app) No-show recovery for appointment clinics: risk scoring, reminder plans and ranked waitlist backfill. React, TypeScript, Vercel.
-- [hookdoctor](https://github.com/akx-vishnu/hookdoctor) · [live](https://hookdoctor.vercel.app) Find out why a webhook signature fails: paste a request and a test secret, get the cause for Stripe, GitHub, Slack, Shopify, Standard Webhooks and Linear. Runs in your browser.
 
 ## 🔀 Recent merged pull requests
 
+- [shuxiachai/academic-commercialization-agent#1753](https://github.com/shuxiachai/academic-commercialization-agent/pull/1753) Read official pages by title and excerpt without storage words
 - [shuxiachai/academic-commercialization-agent#1557](https://github.com/shuxiachai/academic-commercialization-agent/pull/1557) Label the scorecard opportunity as such in the brief
 - [shuxiachai/academic-commercialization-agent#1552](https://github.com/shuxiachai/academic-commercialization-agent/pull/1552) Print a source's address, not the search box
 - [shuxiachai/academic-commercialization-agent#1467](https://github.com/shuxiachai/academic-commercialization-agent/pull/1467) Give the start page and the admin console a main landmark
 - [shuxiachai/academic-commercialization-agent#1468](https://github.com/shuxiachai/academic-commercialization-agent/pull/1468) Underline links in a report's text and under the start page's scorecard
-- [mirabase/mirabase#579](https://github.com/mirabase/mirabase/pull/579) docs: add the Chinese glossary
 <!-- END -->
 
 <br/>
